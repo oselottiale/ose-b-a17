@@ -4,8 +4,8 @@
       "updates": [
         {
           "version": "1.0",
-          "update_link": "https://example.com/extensions/first-addon-1.0.xpi",
-          "update_hash": "sha256:<sha256_of_first_addon_1_0_2_xpi>"
+          "update_link": "http://dev.oseale.com/firefox/extensions/OSE-auto-open-url-v1-0.xpi",
+          "update_hash": "sha256:e8b77b4ba3944bb64642a750b2cb0017da27639f4551a9743919c83ade72888b"
         }
       ]
     },
