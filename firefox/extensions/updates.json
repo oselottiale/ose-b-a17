@@ -4,17 +4,17 @@
       "updates": [
         {
           "version": "1.0",
-          "update_link": "http://dev.oseale.com/firefox/extensions/OSE-auto-open-url-v1-0.xpi",
+          "update_link": "https://dev.oseale.com/firefox/extensions/OSE-auto-open-url-v1-0.xpi",
           "update_hash": "sha256:e8b77b4ba3944bb64642a750b2cb0017da27639f4551a9743919c83ade72888b"
         }
       ]
     },
-    "second-addon@example.com": {
+    "visibility-fix@oseale.com": {
       "updates": [
         {
-          "version": "2.1.0",
-          "update_link": "https://example.com/extensions/second-addon-2.1.0.xpi",
-          "update_hash": "sha256:<sha256_of_second_addon_2_1_0_xpi>"
+          "version": "1.0",
+          "update_link": "https://dev.oseale.com/firefox/extensions/OSE-waiting-to-be-signed.xpi",
+          "update_hash": "sha256:<sha256>"
         }
       ]
     }
